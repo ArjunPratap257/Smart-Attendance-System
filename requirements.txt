@@ -1,0 +1,19 @@
+# Core ML & Computer Vision
+opencv-python==4.13.0.92
+insightface==1.0.1
+onnxruntime==1.27.0
+scikit-learn
+numpy
+
+# Google Sheets Sync
+gspread==6.2.1
+google-auth==2.56.0
+
+# Raspberry Pi Hardware (GPIO / I2C LCD)
+RPLCD==1.4.0
+RPi.GPIO==0.7.1
+gpiozero
+
+# Note: On Raspberry Pi OS, install picamera2 via apt and inherit system packages:
+#   sudo apt install -y python3-picamera2
+#   python3 -m venv --system-site-packages venv
